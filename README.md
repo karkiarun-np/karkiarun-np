@@ -12,6 +12,6 @@ I am transitioning into **Data Analytics & Business Intelligence**, focusing on 
 * **[🐍 Python Learning Notes](https://github.com):** Practice exercises and scripts for data manipulation.
 
 #### 📫 Connect With Me
-* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
-* **Email:** [karkiarun.space@gmail.com](mailto:karkiarun.space@gmail.com)
+* **GitHub:** [karkiarun-np](https://github.com/karkiarun-np)
+* **LinkedIn:** [karkiarun](https://linkedin.com)
 
